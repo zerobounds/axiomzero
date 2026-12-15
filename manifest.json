@@ -1,0 +1,39 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "solutions": [
+    {
+      "file": "solutions/9597843f_uniqueQuadraticNeutralEightTrialDesign.lean",
+      "theorem_id": "9597843f-8cf4-5d91-8b9a-c3ac0007dbbf",
+      "theorem_name": "MindUpload.QuadraticCounterbalance.uniqueQuadraticNeutralEightTrialDesign",
+      "title": "The unique eight-trial order canceling quadratic drift and its sharp remaining bias",
+      "url": "https://prove2.me/theorems/9597843f-8cf4-5d91-8b9a-c3ac0007dbbf",
+      "prove2me_submission_id": "3d67c749-3def-4ae2-a6db-1850dd4c07b8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verified_by": [
+        "Lean 4.33.1",
+        "nanoda_bin"
+      ]
+    },
+    {
+      "file": "solutions/5f85d2bd_exactInverseUncertaintyUnderOneLagLeak.lean",
+      "theorem_id": "5f85d2bd-0b40-5120-b5f2-1faf97c5257e",
+      "theorem_name": "MindUpload.LagLeakInverse.exactInverseUncertaintyUnderOneLagLeak",
+      "title": "Sharp inverse uncertainty for a readout with one-tick carryover",
+      "url": "https://prove2.me/theorems/5f85d2bd-0b40-5120-b5f2-1faf97c5257e",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verified_by": [
+        "Lean 4.33.1",
+        "nanoda_bin"
+      ]
+    }
+  ]
+}
