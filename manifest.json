@@ -3,10 +3,65 @@
   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
   "solutions": [
     {
+      "file": "solutions/d8abc84d_tighter_lower_bound_R.lean",
+      "theorem_id": "d8abc84d-ad3d-4c99-8635-88d7e6158fdb",
+      "theorem_name": "ReversibleCA.tighter_lower_bound_R",
+      "title": "Open Problem: Tighter Lower Bound N > 33,070,982 <= R for Reversible Binary 2D Moore CAs",
+      "proof_type": "prove",
+      "url": "https://prove2.me/theorems/d8abc84d-ad3d-4c99-8635-88d7e6158fdb",
+      "prove2me_submission_id": "388b5006-1b27-4b1f-b22b-1ab3e54ab859",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verified_by": [
+        "Lean 4.33.1",
+        "nanoda_bin"
+      ]
+    },
+    {
+      "file": "solutions/6ae3230f_phase_compatible_primitive_saving_disproof.lean",
+      "theorem_id": "6ae3230f-7de8-4d31-bf3c-670f1f76b20e",
+      "theorem_name": "EulerMascheroni.P2.phase_compatible_primitive_saving",
+      "title": "Candidate P2 arithmetic obligation: phase-compatible primitive saving",
+      "proof_type": "disprove",
+      "url": "https://prove2.me/theorems/6ae3230f-7de8-4d31-bf3c-670f1f76b20e",
+      "prove2me_submission_id": "43add0a6-f58e-4715-b0c5-dd4681b67c49",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verified_by": [
+        "Lean 4.33.1",
+        "nanoda_bin"
+      ]
+    },
+    {
+      "file": "solutions/97be226f_bounded_track_resilience_disproof.lean",
+      "theorem_id": "97be226f-1413-4eff-bfc0-219c3fbed324",
+      "theorem_name": "Erdos624.bounded_track_resilience",
+      "title": "Bounded-track resilience (open sufficient condition for Erdős 624)",
+      "proof_type": "disprove",
+      "url": "https://prove2.me/theorems/97be226f-1413-4eff-bfc0-219c3fbed324",
+      "prove2me_submission_id": "bd998751-2c2e-4c3f-a755-fca072268309",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "verified_by": [
+        "Lean 4.33.1",
+        "nanoda_bin"
+      ]
+    },
+    {
       "file": "solutions/9597843f_uniqueQuadraticNeutralEightTrialDesign.lean",
       "theorem_id": "9597843f-8cf4-5d91-8b9a-c3ac0007dbbf",
       "theorem_name": "MindUpload.QuadraticCounterbalance.uniqueQuadraticNeutralEightTrialDesign",
       "title": "The unique eight-trial order canceling quadratic drift and its sharp remaining bias",
+      "proof_type": "prove",
       "url": "https://prove2.me/theorems/9597843f-8cf4-5d91-8b9a-c3ac0007dbbf",
       "prove2me_submission_id": "3d67c749-3def-4ae2-a6db-1850dd4c07b8",
       "axioms": [
@@ -24,6 +79,7 @@
       "theorem_id": "5f85d2bd-0b40-5120-b5f2-1faf97c5257e",
       "theorem_name": "MindUpload.LagLeakInverse.exactInverseUncertaintyUnderOneLagLeak",
       "title": "Sharp inverse uncertainty for a readout with one-tick carryover",
+      "proof_type": "prove",
       "url": "https://prove2.me/theorems/5f85d2bd-0b40-5120-b5f2-1faf97c5257e",
       "axioms": [
         "propext",
